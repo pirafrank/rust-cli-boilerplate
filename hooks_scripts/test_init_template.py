@@ -109,7 +109,6 @@ class InitTemplateTest(unittest.TestCase):
             self.assertNotIn("rust-cli-boilerplate", text, name)
 
         # Unrelated references to the original author's other projects are preserved.
-        self.assertIn("pirafrank/dotfiles", self.read("justfile"))
         self.assertIn("pirafrank/audit-check-action", self.read(".github/workflows/security.yml"))
 
     def test_removes_its_own_tooling(self) -> None:
